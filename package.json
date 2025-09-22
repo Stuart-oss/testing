@@ -1,0 +1,27 @@
+{
+  "name": "m1",
+  "version": "1.0.0",
+  "description": "Este es un proyecto para ver como funciona jest.js",
+  "main": "app.js",
+  "scripts": {
+    "test": "mocha",
+    "test:watch": "jest --watchAll",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "jest",
+    "node",
+    "edteam"
+  ],
+  "author": "xxeduardohuaytallaxx@gmail.com",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "chai-as-promised": "^8.0.2",
+    "jest": "^30.1.3",
+    "mocha": "^11.7.2"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
