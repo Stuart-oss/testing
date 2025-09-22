@@ -1,0 +1,16 @@
+image: node:latest
+
+stages:
+  - test
+  - build
+
+job1:
+  stage: test
+  script: 
+    - npm install
+    - npm test
+
+job2:
+  stage: build
+  script: 
+    - npm install
